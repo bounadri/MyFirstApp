@@ -4,6 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1565c0">
+<link rel="manifest" href="./manifest.json">
 <title>MyFirstApp</title>
 <style>
 body {
@@ -30,6 +32,7 @@ button {
 </style>
 </head>
 <body>
+
 <div class="container">
 <h1>تطبيقي الأول</h1>
 <p>مرحباً بك في MyFirstApp</p>
@@ -37,5 +40,14 @@ button {
 اضغط هنا
 </button>
 </div>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js");
+  });
+}
+</script>
+
 </body>
 </html>

@@ -1,0 +1,9 @@
+
+{
+  "appId": "com.bounadri.myfirstapp",
+  "appName": "MyFirstApp",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

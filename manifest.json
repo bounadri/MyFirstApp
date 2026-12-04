@@ -1,0 +1,12 @@
+
+{
+  "name": "MyFirstApp",
+  "short_name": "MyApp",
+  "description": "تطبيقي الأول",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1565c0",
+  "lang": "ar",
+  "dir": "rtl"
+}
